@@ -2,13 +2,6 @@
   "note": "Articles publish in order, one per weekly run (Tue 16:00 UTC). The publisher takes queue[0], wires it in, then removes it. Refill this list to keep weeks of hands-off publishing ready. Each article HTML lives in _queue/ and uses {{DATE}} and {{MONTH_YEAR}} placeholders filled with the real publish date.",
   "queue": [
     {
-      "file": "the-shelf-talker-nobody-reads.html",
-      "slug": "the-shelf-talker-nobody-reads",
-      "title": "The Shelf Talker Nobody Reads",
-      "tag": "Retail",
-      "description": "Most of what a brand writes for the store goes unread. A look at what actually communicates a product to a shopper who gives it about two seconds."
-    },
-    {
       "file": "the-rejection-email-deserves-care.html",
       "slug": "the-rejection-email-deserves-care",
       "title": "The Rejection Email Deserves Care",
@@ -28,6 +21,13 @@
       "title": "The Meeting That Should Have Been Nothing",
       "tag": "Leadership",
       "description": "Most recurring meetings survive because nobody remembers deciding to keep them. A look at how I audit my own calendar and what I have learned from cancelling things."
+    },
+    {
+      "file": "the-skills-test-that-tests-nothing.html",
+      "slug": "the-skills-test-that-tests-nothing",
+      "title": "The Skills Test That Tests Nothing",
+      "tag": "Careers",
+      "description": "Take-home tests and timed assessments promise objectivity in hiring. Often they measure only how well someone handles a test, not how they would handle the job."
     }
   ]
 }
