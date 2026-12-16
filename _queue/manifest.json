@@ -2,13 +2,6 @@
   "note": "Articles publish in order, one per weekly run (Tue 16:00 UTC). The publisher takes queue[0], wires it in, then removes it. Refill this list to keep weeks of hands-off publishing ready. Each article HTML lives in _queue/ and uses {{DATE}} and {{MONTH_YEAR}} placeholders filled with the real publish date.",
   "queue": [
     {
-      "file": "the-quiet-cost-of-slow-decisions.html",
-      "slug": "the-quiet-cost-of-slow-decisions",
-      "title": "The Quiet Cost of Slow Decisions",
-      "tag": "Leadership",
-      "description": "Indecision rarely looks like failure while it is happening. It looks like diligence, and its costs show up later in people who stop bringing you their best ideas."
-    },
-    {
       "file": "the-meeting-that-should-have-been-nothing.html",
       "slug": "the-meeting-that-should-have-been-nothing",
       "title": "The Meeting That Should Have Been Nothing",
@@ -28,6 +21,13 @@
       "title": "Writing Is Evidence Of Thinking",
       "tag": "Careers",
       "description": "As AI makes polished text free, the written page no longer proves much. What it can still show is how a person reasons, and that is worth learning to read."
+    },
+    {
+      "file": "reviewing-work-you-did-not-write.html",
+      "slug": "reviewing-work-you-did-not-write",
+      "title": "Reviewing Work You Did Not Write",
+      "tag": "Careers",
+      "description": "As AI produces more first drafts, the scarce skill is judging work you did not write. Reviewing is a craft, and most of us were never taught it."
     }
   ]
 }
