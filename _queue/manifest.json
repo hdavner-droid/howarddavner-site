@@ -2,13 +2,6 @@
   "note": "Articles publish in order, one per weekly run (Tue 16:00 UTC). The publisher takes queue[0], wires it in, then removes it. Refill this list to keep weeks of hands-off publishing ready. Each article HTML lives in _queue/ and uses {{DATE}} and {{MONTH_YEAR}} placeholders filled with the real publish date.",
   "queue": [
     {
-      "file": "the-meeting-that-should-have-been-nothing.html",
-      "slug": "the-meeting-that-should-have-been-nothing",
-      "title": "The Meeting That Should Have Been Nothing",
-      "tag": "Leadership",
-      "description": "Most recurring meetings survive because nobody remembers deciding to keep them. A look at how I audit my own calendar and what I have learned from cancelling things."
-    },
-    {
       "file": "the-skills-test-that-tests-nothing.html",
       "slug": "the-skills-test-that-tests-nothing",
       "title": "The Skills Test That Tests Nothing",
@@ -28,6 +21,13 @@
       "title": "Reviewing Work You Did Not Write",
       "tag": "Careers",
       "description": "As AI produces more first drafts, the scarce skill is judging work you did not write. Reviewing is a craft, and most of us were never taught it."
+    },
+    {
+      "file": "read-the-date-on-the-can.html",
+      "slug": "read-the-date-on-the-can",
+      "title": "Read the Date on the Can",
+      "tag": "Retail",
+      "description": "A date code is a small printed promise. It also shows how well a beverage company understands its own production, sales, and shelves."
     }
   ]
 }
