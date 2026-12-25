@@ -80,13 +80,22 @@ def fetch(url, timeout=20):
         return r.status, r.read().decode("utf-8", "replace")
 
 
+def loc_for(section, path):
+    """Canonical URL for a page. A folder's index.html is served (and listed in
+    the sitemap) as the folder URL, e.g. /press/ — never as /press/index.html,
+    which would be a duplicate of the same page."""
+    if path.stem == "index":
+        return "{}/{}/".format(BASE, section)
+    return "{}/{}/{}.html".format(BASE, section, path.stem)
+
+
 def expected_urls():
     out = []
     for section in SECTIONS:
         folder = ROOT / section
         if folder.is_dir():
             for path in sorted(folder.glob("*.html")):
-                out.append("{}/{}/{}.html".format(BASE, section, path.stem))
+                out.append(loc_for(section, path))
     return out
 
 
@@ -152,16 +161,16 @@ def main():
             continue
         for path in sorted(folder.glob("*.html")):
             meta = article_meta(path)
-            loc = "{}/{}/{}.html".format(BASE, section, meta["slug"])
+            loc = loc_for(section, path)
 
-            if loc not in sitemap_src and loc not in "\n".join(new_urls):
+            if "<loc>{}</loc>".format(loc) not in sitemap_src and loc not in "\n".join(new_urls):
                 new_urls.append(
                     "  <url><loc>{}</loc><lastmod>{}</lastmod>"
                     "<priority>{}</priority></url>".format(loc, meta["date"], priority)
                 )
                 notes.append("sitemap  + {}/{}".format(section, meta["slug"]))
 
-            if section == CARDED:
+            if section == CARDED and path.stem != "index":
                 # Match the card in EITHER historical format: single/double quotes,
                 # with or without .html, so we never insert a duplicate.
                 carded = re.search(
