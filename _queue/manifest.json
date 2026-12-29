@@ -2,13 +2,6 @@
   "note": "Articles publish in order, one per weekly run (Tue 16:00 UTC). The publisher takes queue[0], wires it in, then removes it. Refill this list to keep weeks of hands-off publishing ready. Each article HTML lives in _queue/ and uses {{DATE}} and {{MONTH_YEAR}} placeholders filled with the real publish date.",
   "queue": [
     {
-      "file": "the-skills-test-that-tests-nothing.html",
-      "slug": "the-skills-test-that-tests-nothing",
-      "title": "The Skills Test That Tests Nothing",
-      "tag": "Careers",
-      "description": "Take-home tests and timed assessments promise objectivity in hiring. Often they measure only how well someone handles a test, not how they would handle the job."
-    },
-    {
       "file": "writing-is-evidence-of-thinking.html",
       "slug": "writing-is-evidence-of-thinking",
       "title": "Writing Is Evidence Of Thinking",
@@ -28,6 +21,13 @@
       "title": "Read the Date on the Can",
       "tag": "Retail",
       "description": "A date code is a small printed promise. It also shows how well a beverage company understands its own production, sales, and shelves."
+    },
+    {
+      "file": "how-many-cans-in-a-case.html",
+      "slug": "how-many-cans-in-a-case",
+      "title": "How Many Cans in a Case",
+      "tag": "Retail",
+      "description": "Case pack size looks like a warehouse detail. It decides how much risk a retailer takes on your drink, and how fresh that drink is when someone buys it."
     }
   ]
 }
